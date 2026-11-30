@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TextBridge</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="pair" class="pair hidden">
+  <div class="pair-card">
+    <div class="logo"></div>
+    <h1>Pair with your phone</h1>
+    <p>Open TextBridge on your phone and type the 6-digit pairing code shown there.</p>
+    <input id="pairCode" inputmode="numeric" maxlength="7" placeholder="123 456" autocomplete="off">
+    <button id="pairBtn" class="primary">Pair</button>
+    <div id="pairErr" class="err"></div>
+  </div>
+</div>
+
+<div id="app" class="app hidden">
+  <aside class="side">
+    <div class="side-top">
+      <div class="brand"><div class="logo small"></div><span id="phoneName">TextBridge</span></div>
+      <button id="newBtn" class="primary" title="New message (Ctrl+N)">New message</button>
+    </div>
+    <input id="search" class="search" placeholder="Search conversations">
+    <div id="convs" class="convs"></div>
+  </aside>
+  <main class="main">
+    <div id="empty" class="empty">Pick a conversation, or start a new message.</div>
+    <div id="chat" class="chat hidden">
+      <header class="chat-head">
+        <div class="avatar" id="chatAvatar"></div>
+        <div class="chat-title">
+          <div id="chatTitle"></div>
+          <div id="chatSub" class="sub"></div>
+        </div>
+      </header>
+      <div id="newTo" class="new-to hidden">
+        <span class="label">To:</span>
+        <div id="chips" class="chips"></div>
+        <input id="toInput" placeholder="Type a name or number, then press Enter" autocomplete="off">
+        <div id="suggest" class="suggest hidden"></div>
+      </div>
+      <div id="msgs" class="msgs"></div>
+      <div class="composer">
+        <div id="attachPreview" class="attach-preview hidden">
+          <img id="attachImg" alt="">
+          <button id="attachRemove" class="icon" title="Remove picture">x</button>
+        </div>
+        <div class="compose-row">
+          <button id="attachBtn" class="icon" title="Attach picture">
+            <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M19 5H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 12H5l3.5-4.5 2.5 3 3.5-4.5L19 17zM8 10.5A1.5 1.5 0 1 1 8 7.5a1.5 1.5 0 0 1 0 3z"/></svg>
+          </button>
+          <input id="fileInput" type="file" accept="image/*" class="hidden">
+          <textarea id="text" rows="1" placeholder="Text message"></textarea>
+          <div id="viaWrap" class="via hidden">
+            <button data-via="rcs" class="seg">RCS</button><button data-via="sms" class="seg">SMS</button>
+          </div>
+          <button id="sendBtn" class="primary send" title="Send (Enter)">Send</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<div id="banner" class="banner hidden"></div>
+<div id="toast" class="toast hidden"></div>
+<div id="lightbox" class="lightbox hidden"><img id="lightImg" alt=""></div>
+
+<script src="app.js"></script>
+</body>
+</html>
