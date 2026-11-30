@@ -7,7 +7,8 @@ Read and send your phone's texts (SMS, MMS, and RCS replies) from your Windows P
 - The chat screen itself lives in `android/app/src/main/assets/web/`.
 
 ## Download
-Get `TextBridge.apk` and `TextBridge.exe` from the Releases page.
+- PC: [TextBridge.exe](https://github.com/wvfouram/textbridge/raw/main/downloads/TextBridge.exe)
+- Phone: [TextBridge.apk](https://github.com/wvfouram/textbridge/raw/main/downloads/TextBridge.apk)
 
 ## Build
 - Phone: `cd android && gradle assembleRelease` (needs Android SDK 35 and your own signing key named `textbridge.keystore`).
